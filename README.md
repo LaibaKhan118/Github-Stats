@@ -1,7 +1,11 @@
-<h1 align="center">GitHub Insights</h1>
+<h1 align="center">Copy of GitHub Insights</h1>
+
+> This repo is my personal copy of a team project.
+> - I removed the main background color and the Gradient Border
+
 
 <p align="center">
-  <img src="https://yourinsights.vercel.app/api/insight?username=mojombo&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="GitHub Insights" />
+ <a href="https://github.com/nishatrhythm/GitHub-Insights/tree/main">Original Repository</a>
 </p>
 
 <p align="center">
